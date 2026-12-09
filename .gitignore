@@ -1,0 +1,12 @@
+# PDFs de referencia locais (manter fora do repositorio Git)
+*.pdf
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs e temporarios
+*.log
+*.tmp
+__pycache__/
